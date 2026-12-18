@@ -1,0 +1,24 @@
+{
+  "name": "solid-strata",
+  "version": "0.1.0",
+  "description": "Reference implementation of a replicated-state client cache for Solid 2: normalized confirmed rows, an optimistic pending layer, count/window continuity, IndexedDB persistence, and cross-tab fan-out.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "solid-js": "^2.0.0"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "^3.0.1",
+    "@solidjs/web": "2.0.5",
+    "fake-indexeddb": "^6.2.9",
+    "solid-js": "2.0.5",
+    "typescript": "^5.5.0",
+    "vitest": "5.1.2"
+  }
+}
